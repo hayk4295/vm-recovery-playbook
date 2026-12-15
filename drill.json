@@ -1,0 +1,10 @@
+{
+ "vm":"lab-worker",
+ "backup_id_used":"SYN-BEST",
+ "outage_at":"2026-12-14T01:20:00Z",
+ "recovery_started_at":"2026-12-14T01:25:00Z",
+ "service_verified_at":"2026-12-14T01:48:00Z",
+ "objectives":{"rto_minutes":30,"rpo_minutes":25},
+ "isolated_environment":true,
+ "checks":{"boot":true,"service":true,"data":true}
+}
